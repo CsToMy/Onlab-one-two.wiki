@@ -34,5 +34,8 @@
 * I created a new branch from master. DotNetSolutionV2 contains the new project with the saved scripts and source files.
 * I turned of the authentication and user management for now. In the future these will be useful.
 * There is a database and REST API for it, however there is no address for it now. I have to learn how to configure the solution for reach remote REST APIs.
+* I need to mesure the performance and find an optimal solution for process more than 1 million nodes. If this is optimal than I must measure how optimal, when it have to process lot's of request.
+** I must design the methods of the measurements.
 
 ### Questions:
+* How can I measure the performance?
