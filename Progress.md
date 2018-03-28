@@ -36,7 +36,8 @@
 * There is a database and REST API for it, however there is no address for it now. I have to learn how to configure the solution for reach remote REST APIs.
 * I need to mesure the performance and find an optimal solution for process more than 1 million nodes. If this is optimal than I must measure how optimal, when it have to process lot's of request.
 * I must design the methods of the measurements.
-* Exception handling!!!
+* Exception handling!!! I must create a huge error node to show the exception message. More child for more controlability.
 
 ### Questions:
 * How can I measure the performance?
+* How can I join the search module (Dani's) to this module?
